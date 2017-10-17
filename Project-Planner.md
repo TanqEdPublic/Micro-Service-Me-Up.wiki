@@ -1,6 +1,4 @@
-...
-...
-# Week 4 | _1-7/10/2017_
+# Week 1-4 | _1-7/10/2017_
 ## Project planning
 ***
 * Architecture plan
