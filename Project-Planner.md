@@ -1,12 +1,14 @@
 ...
 ...
 # Week 4 | _1-7/10/2017_
+## Project planning
 ***
 * Architecture plan
 * Technological research
 * Project proposal presentation 
 
 # Week 5 | _8-14/10/2017_
+## Netflix Cloud setup
 ***
 * Set up Eureka discovery Service
 * Set up Zuul Proxy Service
@@ -15,17 +17,21 @@
 * Create Wiki for Docker
 
 # Week 6 | _15-21/10/2017_
+## Netflix Cloud setup continue
 ***
 * Re-configure Eureka. Problems with renewals and threshold
 * Document Netflix Cloud technologies
 * Create simple micro service to test Eureka and Zuul
-* Start thinking about security and authentication
+* Start thinking about services security
+* Docker databases test run
 
 # Week 7 | _22-28/10/2017_
+## Registration
 ***
 * Registration Service
 * 
 # Week 8 | _29/10-04/11/2017_
+## Authentication
 ***
 *
 *
