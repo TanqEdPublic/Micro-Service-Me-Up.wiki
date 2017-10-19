@@ -1,6 +1,29 @@
-# Why using Spring Cloud and Netflix API?
+# Why using Spring Cloud API and Netflix OSS?
 
-For our project to achieve micro services architecture back-end, we have decided to use Spring Cloud API
-to layout infrastructure for communication between services. 
-Netflix kindly made their Cloud API publicly available and Spring makes it available for Java Spring developers. 
-This APIs provides better solutions for common distributed systems problems.
+To achieve our goals in developing micro services distributed system, we decided to use Spring Cloud Netflix API.
+Netflix provides solutions for common distributed systems problems, that are test proven by their own services.
+Spring Cloud Netflix integrate Netflix OSS (Operation Support System) to use in Spring Boot applications, auto-configuring and adapting it to Spring environment. With all this technologies in place, it becomes easier to build large scale distributed systems with flexible components that can be added, changed or even removed without critically effecting the whole system. 
+
+## Components from the Netflix shop
+
+### Service Discovery (_Eureka_)
+
+Imagine our distributed system has 20 micro services spread across the network.
+In order for system to be as the whole, this services have to communicate with each other.
+How would one service know about others on the network? Would each service have to keep 
+a record of other services on the network? 
+Netflix answers this question with Eureka Service Discovery API.
+If a service has to become a part of a system, it has to subscribe to Eureka.
+Eureka registers services into it's lookup table and allows other services to find it.
+The idea is similar to how DNS works on World Wide Web. 
+
+### Intelligent proxy routing (_Zuul_)
+
+Zuul service is a gateway to our distributed system. All the requests from clients of the services 
+initially coming here. Zuul than uses Eureka service discovery to find a path to a particular micro service
+the request is related to. Why it is called intelligent routing? Zuul allows to filter heading of the requests, refine
+it and create a custom headers to further requests to a micro service.
+
+* **Circuit Breaker (_Hystrix_)**
+
+* **Client Side Load Balancing (_Ribbon_)**
