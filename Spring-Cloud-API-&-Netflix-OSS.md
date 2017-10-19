@@ -24,6 +24,52 @@ initially coming here. Zuul than uses Eureka service discovery to find a path to
 the request is related to. Why it is called intelligent routing? Zuul allows to filter heading of the requests, refine
 it and create a custom headers to further requests to a micro service.
 
-* **Circuit Breaker (_Hystrix_)**
+### Circuit Breaker (_Hystrix_)
 
-* **Client Side Load Balancing (_Ribbon_)**
+### Client Side Load Balancing (_Ribbon_)
+
+## How to use API
+
+### Eureka Service Discovery
+
+An embedded Eureka server can be created with declarative Java configuration by following this steps.
+
+1. **Dependencies**
+
+In our project, we use Maven dependency management system, so Eureka Spring application will use 'pom.xml' file 
+to obtain specified dependencies from Maven repositories. 
+
+Add the following to `pom.xml` dependencies section:
+
+```
+<dependency>
+     <!-- Spring Cloud starter -->
+     <groupId>org.springframework.cloud</groupId>
+     <artifactId>spring-cloud-starter</artifactId>
+</dependency>
+
+<dependency>
+    <!-- Eureka service registration -->
+    <groupId>org.springframework.cloud</groupId>
+    <artifactId>spring-cloud-starter-eureka-server</artifactId>
+</dependency>
+```
+2. **Enabling Eureka**
+
+To enable Eureka inside Spring Boot application, we need to add `@EnableEurekaServer` annotation to a main method class. 
+
+```
+@SpringBootApplication
+@EnableEurekaServer
+public class ServiceDiscoveryServer {
+    public static void main(String[] args) {
+        // Tell server to look for application.properties or application.yml
+        System.setProperty("spring.config.name", "application");
+        SpringApplication.run(ServiceDiscoveryServer.class, args);
+    }
+}
+```
+
+3. **Configuring Eureka** 
+
+We can configure Eureka inside `application.yml` file located in resources directory.
