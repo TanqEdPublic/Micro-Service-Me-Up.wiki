@@ -58,7 +58,7 @@ Add the following to `pom.xml` dependencies section:
 
 To enable Eureka inside Spring Boot application, we need to add `@EnableEurekaServer` annotation to a main method class. 
 
-```
+```Java
 @SpringBootApplication
 @EnableEurekaServer
 public class ServiceDiscoveryServer {
@@ -75,7 +75,7 @@ public class ServiceDiscoveryServer {
 We can configure Eureka inside `application.yml` configuration file located in resources directory.
 
 *Basic Eureka Server config:*
-```
+```YAML
 server:
     port: 8080 # or some other preferred port
 
