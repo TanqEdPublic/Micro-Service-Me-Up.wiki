@@ -86,9 +86,9 @@ Eureka:
     instance: # properties related to behavior of this particular Eureka instance
 
         leaseExpirationDurationInSeconds: 10 # indicates the time that eureka server waits since it received the last
-                                             # heartbeat before it can remove this instance from its view
+                                             # heartbeat before it can remove this instance from its view.
 
-    # this attributes are to subscribe Eureka Clients. Since Eureka is not a Client, don't subscribe it to yourself.
+    # this attributes are to subscribe Eureka Clients. Since Eureka is not a Client, don't subscribe it to itself.
     client:
         registerWithEureka: false
         fetchRegistry: false
@@ -106,7 +106,41 @@ eureka:
     client:
         serviceUrl:
             defaultZone: http://localhost:8080/eureka/ # address of an Eureka Server
+
 ```
 
 ### Zuul Proxy Server
 
+Zuul Server can be created using Java Spring Boot framework, just like an Eureka.
+
+1. *Dependencies*
+
+Add following dependencies to your Spring Boot project's `pom.xml`:
+```XML
+<dependency>
+	<groupId>org.springframework.cloud</groupId>
+	<artifactId>spring-cloud-starter-zuul</artifactId>
+</dependency>
+
+<dependency> 
+	<groupId>org.springframework.cloud</groupId>
+	<artifactId>spring-cloud-starter-eureka</artifactId>
+</dependency>
+```
+
+2. *Enabling Zuul*
+
+Enabling Zuul Proxy Server in your Boot project entry file:
+
+```Java
+@SpringBootApplication
+@EnableDiscoveryClient
+@EnableZuulProxy
+public class ZuulProxyServiceApplication {
+
+	public static void main(String[] args) {
+                System.setProperty("spring.config.name", "application");
+		SpringApplication.run(ZuulProxyServiceApplication.class, args);
+	}
+}
+```
