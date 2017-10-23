@@ -70,7 +70,7 @@ public class ServiceDiscoveryServer {
 }
 ```
 
-3. **Configuring Eureka** 
+3. **Configuring Eureka and it's clients** 
 
 We can configure Eureka inside `application.yml` configuration file located in resources directory.
 
@@ -95,6 +95,18 @@ Eureka:
 
 ```
 
+To configure client that needs to subscribe to Eureka Server add the following to application.yml:
+
+*Basic Client Server config*
+```YAML
+eureka:
+    instance:
+        prefer-ip-address: true # when the application registers with eureka, it will use its IP Address rather than its hostname
+        leaseRenewalIntervalInSeconds: 5   # how often client send heartbeats to Eureka server
+    client:
+        serviceUrl:
+            defaultZone: http://localhost:8080/eureka/ # address of an Eureka Server
+```
 
 ### Zuul Proxy Server
 
