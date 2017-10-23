@@ -72,4 +72,29 @@ public class ServiceDiscoveryServer {
 
 3. **Configuring Eureka** 
 
-We can configure Eureka inside `application.yml` file located in resources directory.
+We can configure Eureka inside `application.yml` configuration file located in resources directory.
+
+*Basic Eureka Server config:*
+```
+server:
+    port: 8080 # or some other preferred port
+
+Eureka:
+    server: # properties related to server behavior 
+
+
+    instance: # properties related to behavior of this particular Eureka instance
+
+        leaseExpirationDurationInSeconds: 10 # indicates the time that eureka server waits since it received the last
+                                             # heartbeat before it can remove this instance from its view
+
+    # this attributes are to subscribe Eureka Clients. Since Eureka is not a Client, don't subscribe it to yourself.
+    client:
+        registerWithEureka: false
+        fetchRegistry: false
+
+```
+
+
+### Zuul Proxy Server
+
