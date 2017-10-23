@@ -41,7 +41,7 @@ to obtain specified dependencies from Maven repositories.
 
 Add the following to `pom.xml` dependencies section:
 
-```
+```XML
 <dependency>
      <!-- Spring Cloud starter -->
      <groupId>org.springframework.cloud</groupId>
