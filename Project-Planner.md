@@ -33,7 +33,7 @@
 * Subscribe to Eureka
 * Route registration service to Zuul
 * Query database through Zuul gateway
-* find a way to open a port locally (for programming process)
+* Find a way to open a port locally (for programming process)
 
 # Week 8 | _29/10-04/11/2017_
 ## Authentication
