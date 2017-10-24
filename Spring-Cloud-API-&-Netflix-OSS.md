@@ -101,10 +101,13 @@ To configure client that needs to subscribe to Eureka Server add the following t
 ```YAML
 eureka:
     instance:
-        prefer-ip-address: true # when the application registers with eureka, it will use its IP Address rather than its hostname
-        leaseRenewalIntervalInSeconds: 5   # how often client send heartbeats to Eureka server
+        prefer-ip-address: true # When the application registers with eureka, 
+                                # it will use its IP Address rather than its hostname.
+        leaseRenewalIntervalInSeconds: 5   # How often client send heartbeats to Eureka server
     client:
         serviceUrl:
+            # It is possible to configure service urls so that client uses closest zone of availability
+            # Check for references: https://github.com/spring-cloud/spring-cloud-netflix/issues/1327
             defaultZone: http://localhost:8080/eureka/ # address of an Eureka Server
 
 ```
@@ -144,3 +147,40 @@ public class ZuulProxyServiceApplication {
 	}
 }
 ```
+
+3. *Configuring Zuul*
+
+We can configure Zuul using `properties.yml`.
+What's need to be done is to subscribe Zuul to Eureka
+and path definitions to other services Zuul proxying to.
+
+*Basic Zuul config file would look something like this:*
+
+```YML
+# Name your application. Eureka will use this naming for discovery.
+spring:
+    application:
+        name: gateway
+
+# Subscribe with Eureka Server
+eureka:
+    instance:
+        prefer-ip-address: true 
+        leaseRenewalIntervalInSeconds: 5  
+
+    client: 
+        serviceUrl:
+             defaultZone: http://localhost:8080/eureka
+
+# Zuul configurations
+zuul:
+    routes:
+        demo1: # 
+            path: /demo1/** # paths that are exposed for Zuul to proxy to
+            serviceId: DEMO1 # name of an Eureka aware service 
+        dome2: 
+            path: /demo2/**
+            serviceId: DEMO2
+```
+
+4. *Customizing Zuul filters*
