@@ -26,8 +26,12 @@
 # Week 7 | _22-28/10/2017_
 ## Registration
 ***
-* Registration Service
-* 
+* Create simple registration service and subscribe to Eureka
+* Connect Neo4j database to registration service
+* Add sample data to database
+* Route registration service to Zuul
+* Query database through Zuul gateway
+
 # Week 8 | _29/10-04/11/2017_
 ## Authentication
 ***
