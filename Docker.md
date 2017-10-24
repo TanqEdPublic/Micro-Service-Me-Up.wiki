@@ -44,7 +44,7 @@ Developers using Docker don’t have to install and configure complex databases 
 
 1. Containerize an existing project:
 Docker has a simple Dockerfile file format that it uses to specify the "layers" of an image. So let’s create **src/main/docker** folder and create a Dockerfile in Spring Boot project:
-```Shell
+```bash
 FROM frolvlad/alpine-oraclejdk8:slim
 VOLUME /tmp
 ADD demo-0.0.1-SNAPSHOT.jar app.jar
