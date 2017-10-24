@@ -26,11 +26,14 @@
 # Week 7 | _22-28/10/2017_
 ## Registration
 ***
-* Create simple registration service and subscribe to Eureka
+* Create simple registration service
 * Connect Neo4j database to registration service
+* Connect Mongo database to (Profile) service
 * Add sample data to database
+* Subscribe to Eureka
 * Route registration service to Zuul
 * Query database through Zuul gateway
+* find a way to open a port locally (for programming process)
 
 # Week 8 | _29/10-04/11/2017_
 ## Authentication
