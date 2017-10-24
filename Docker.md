@@ -55,7 +55,7 @@ ENTRYPOINT [ "sh", "-c", "java $JAVA_OPTS -Djava.security.egd=file:/dev/./urando
 **demo-0.0.1-SNAPSHOT.jar** can be find in the **target** folder, change the file name with your .jar file
 
 2. Add a new plugin to **pom.xml** :
-```
+```XML
 <properties>
    <docker.image.prefix>ImageName</docker.image.prefix>
 </properties>
