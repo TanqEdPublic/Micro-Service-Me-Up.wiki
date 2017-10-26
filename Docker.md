@@ -52,7 +52,7 @@ RUN sh -c 'touch /app.jar'
 ENV JAVA_OPTS=""
 ENTRYPOINT [ "sh", "-c", "java $JAVA_OPTS -Djava.security.egd=file:/dev/./urandom -jar /app.jar" ]
 ```
-**demo-0.0.1-SNAPSHOT.jar** can be find in the **target** folder, change the file name with your .jar file
+**demo-0.0.1-SNAPSHOT.jar** can be founnd in the **target** folder, change the file name with your .jar file. you can also use IDE (Eclipse/Intellij etc.) to build a .jar file 
 
 2. Add a new plugin to **pom.xml** :
 ```XML
