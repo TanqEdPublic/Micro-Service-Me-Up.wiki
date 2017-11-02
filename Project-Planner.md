@@ -44,7 +44,7 @@
 * Find a way to secure Spring Cloud globally
 * 
 
-Week 10 | _5/11/2017_
+# Week 10 | _5/11/2017_
 ## Profile Service
 ***
 * Build a service that handles profile related requests
