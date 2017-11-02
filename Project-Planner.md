@@ -33,14 +33,22 @@
 * Subscribe to Eureka
 * Route registration service to Zuul
 * Query database through Zuul gateway
-* Find a way to open a port locally (for programming process)
-
-# Week 8 | _29/10-04/11/2017_
-## Authentication
+* ~~Find a way to open a port locally (for programming process)~~
 ***
-*
-*
 
+
+# Week 8-9 | _29/10-04/11/2017_
+## Authentication and User Verification
+***
+* Verify registered user by email and activate account 
+* Find a way to secure Spring Cloud globally
+* 
+
+Week 10 | _5/11/2017_
+## Profile Service
+***
+* Build a service that handles profile related requests
+* Querying, editing, adding, removing profile properties
 
 
 
