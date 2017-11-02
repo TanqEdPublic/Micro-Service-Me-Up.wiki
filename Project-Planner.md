@@ -37,14 +37,15 @@
 ***
 
 
-# Week 8-9 | _29/10-04/11/2017_
+# Week 8-9 | _29/10-15/11/2017_
 ## Authentication and User Verification
 ***
+* Document problems and solutions to it from last week
 * Verify registered user by email and activate account 
 * Find a way to secure Spring Cloud globally
 * 
 
-# Week 10 | _5/11/2017_
+# Week 10 | _15/11/2017_
 ## Profile Service
 ***
 * Build a service that handles profile related requests
