@@ -41,7 +41,14 @@
 ## Authentication and User Verification
 ***
 * Document problems and solutions to it from last week
-* Verify registered user by email and activate account 
+* Verify registered user by email and activate account
+   1. Create a token and persist to database
+   2. Relate token to a newly registered user
+   3. Create end-point that accepts token verification requests. Token should be placed as a path variable in URL.
+   4. Check if token from request URL exist in database. If not, send exception.
+   5. Make sure that token can be validated only if it is not expired. If expired, send exception.
+
+* Deal with user uniqueness on registration (email / username)
 * Find a way to secure Spring Cloud globally
 * 
 
