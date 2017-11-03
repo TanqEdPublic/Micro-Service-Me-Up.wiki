@@ -9,5 +9,5 @@ Welcome to the Service-Me-Up wiki!
 * 
 
 # Notes from solved problems
-* [Docker related](https://github.com/TanqEdPublic/Service-Me-Up/wiki/Docker-deployment-problems)(deployment etc.)
+* [Docker related](https://github.com/TanqEdPublic/Service-Me-Up/wiki/Docker-deployment-problems) (deployment etc.)
 * [Maven Dependency related](https://github.com/TanqEdPublic/Service-Me-Up/wiki/Maven-Dependencies-for-Spring-Cloud-and-other-Technologies)
