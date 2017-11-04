@@ -11,6 +11,10 @@ Cloud starters are coming in various versions like:
 * Dalston
 * Camden
 
-For more details visit [spring cloud](http://projects.spring.io/spring-cloud/)
+For more details on versions, visit [spring cloud](http://projects.spring.io/spring-cloud/)
 
+The essence of potential problems with Spring Cloud lies in a question "What other technologies you plan to use in this particular project?". 
+Each of Spring Cloud version available has it's own dependency build. Most of them depend on Spring 4.2.x, few on 4.3.x. 
+This can cause a conflicts with newer technologies built for latest Spring releases.
+For example, if we want to use Neo4j database repositories, we have to run application on Spring 4.3.x version, otherwise repository won't be instantiated. Note that Mongodb can rely on 4.2.x. 
 
