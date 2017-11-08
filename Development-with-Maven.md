@@ -48,6 +48,3 @@ Each of Spring Cloud version available has it's own dependency build. Most of th
 This can cause a conflicts with newer technologies built for latest Spring releases.
 For example, if we want to use Neo4j database repositories, we have to run application on Spring 4.3.x version, otherwise repository won't be instantiated. Note that Mongodb can rely on 4.2.x. 
 
-## Installing Maven in Amazon EC2 Linux instance
-
-https://gist.github.com/sebsto/19b99f1fa1f32cae5d00
