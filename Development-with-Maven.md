@@ -1,3 +1,33 @@
+# Maven Installation and Setup on AWS
+
+* Maven Installation
+  Adopted from: https://gist.github.com/sebsto/19b99f1fa1f32cae5d00#gistcomment-1340989
+  ```
+  sudo wget http://repos.fedorapeople.org/repos/dchen/apache-maven/epel-apache-maven.repo -O /etc/yum.repos.d/epel-apache-
+  maven.repo
+  sudo sed -i s/\$releasever/6/g /etc/yum.repos.d/epel-apache-maven.repo
+  sudo yum install -y apache-maven
+  mvn --version
+  ```
+
+AWS Linux machines has Java 1.7.0-openjdk install by default. Our Maven project properties set to Java 1.8
+
+* Installation and Set Up for Java 1.8.0-openjdk
+
+  * List of revision numbers
+  ```yum search java | grep openjdk```
+
+  * We pick following versions from list
+  ```
+  yum install java-1.8.0-openjdk-headless.x86_64
+  yum install java-1.8.0-openjdk-devel.x86_64
+  ```
+  * Run and pick java 1.8
+  ```update-alternatives --config java```
+  * Run and pick java 1.8
+  ```update-alternatives --config javac```
+
+
 # Maven Dependencies Soup
 
 In this article we would like to talk about common issues we met during project development while using Maven 
