@@ -61,4 +61,10 @@ $ docker run [OPTIONS] IMAGE [COMMAND] [ARG...]
     ```bash
     sudo docker run -d --name NAME -e JAVA_TOOL_OPTIONS="-Dspring.profiles.active=aws -Deureka.instance.hostname=$HOSTNAME" --net="host" IMAGENAME
     ```
+
+    If using Java config to set host:
+    ```bash
+    sudo docker run -d --name NAME -e JAVA_TOOL_OPTIONS="-Dspring.profiles.active=aws" --net="host" IMAGENAME
+    ```
+
   The original document: [link](https://stackoverflow.com/questions/31779344/how-should-i-configure-spring-cloud-with-netflix-zuul-and-eureka-in-a-docker-con)
