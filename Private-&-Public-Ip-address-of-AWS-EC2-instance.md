@@ -20,7 +20,7 @@ In your Client Service project, creating a config class like this:
 @Configuration
 @EnableAsync
 @Import(InetUtils.class)
-public class EmailConfiguration {
+public class Configuration {
     @Value("${server.port}")     // get port from yml/properties file
     private int port;
 
